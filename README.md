@@ -1,6 +1,5 @@
 # Thiết lập firewall topology cho mạng doanh nghiệp
 
-Đề tài môn An toàn mạng, Học viện Công nghệ Bưu chính Viễn thông (cơ sở TP.HCM), 2023.
 
 Dựng mạng ba vùng WAN, LAN, DMZ với pfSense; Windows Server 2019 cung cấp Active Directory và DHCP; người dùng bên ngoài truy cập mạng LAN qua OpenVPN xác thực LDAP.
 
