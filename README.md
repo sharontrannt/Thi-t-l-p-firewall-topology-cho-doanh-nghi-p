@@ -54,6 +54,4 @@ Domain: `ad.nhom.com`
 
 ## Người thực hiện
 
-Trần Ngô Gia Tự (N20DCAT055)
-
-Giảng viên: Đàm Minh Lịnh
+Trần Ngô Gia Tự
