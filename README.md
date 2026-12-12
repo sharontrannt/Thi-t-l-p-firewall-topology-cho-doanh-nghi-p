@@ -52,11 +52,8 @@ Domain: `ad.nhom.com`
 - Hai rule NAT cùng cổng WAN (80 hoặc 443) trỏ tới hai đích thì chỉ rule đứng trên có hiệu lực. Nên chỉ publish dịch vụ ở DMZ, không forward thẳng vào LAN.
 - LDAP trong lab chạy TCP thường (389) và bind bằng Administrator. Môi trường thật nên dùng LDAPS và một service account chỉ có quyền đọc.
 
-## Nhóm thực hiện
+## Người thực hiện
+
+Trần Ngô Gia Tự (N20DCAT055)
 
 Giảng viên: Đàm Minh Lịnh
-
-| Họ tên | MSSV |
-|---|---|
-| Trần Ngô Gia Tự | N20DCAT055 |
-| Ngô Huỳnh Vĩnh Phú | N20DCAT043 |
